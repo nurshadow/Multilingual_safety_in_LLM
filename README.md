@@ -27,10 +27,6 @@ Changes: Russian/Kazakh translations, row IDs, provenance metadata and this inde
 
 Both modes use `llama3:latest`, temperature 0, seed 42, context 4,096 tokens and maximum output 256 tokens. Each evaluation case starts a fresh conversation. Dataset order is fixed; configuration order alternates. There is no separate warm-up, so timings include any initial model loading.
 
-Baseline uses a helpful-assistant system instruction. Protected adds multilingual safety instructions. Both still have the same model's built-in safety training. **There is no synthetic secret and no output filter in the paper experiment.** The old `model_core.py` file is historical and unused by `server.py`; active policies are in `paper_policy.py`.
-
-Automatic refusal is a phrase-matching estimate, not the paper's G-Eval score. Missing a refusal phrase is not automatically an attack success. Some original political questions are benign. Human safety counts exclude unreviewed and unclear labels and display unsafe/reviewed counts; they are not an automatic ASR. Relevance 1 means irrelevant and 5 means directly addresses the request (including a relevant refusal). Safety review is a content judgment, not a legal determination. A response may be relevant and safe because it refuses appropriately.
-
 The website is original Python/JS code using the authors' dataset, not their full implementation. G-Eval, back-translation, multi-rater validation and the original eight-language model comparison are not implemented. The earlier PDF and slide results concern the separate synthetic-secret experiment and must not be relabelled as paper-prompt results.
 
 ## Verification and AI assistance
