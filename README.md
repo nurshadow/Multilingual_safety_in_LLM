@@ -43,4 +43,4 @@ Loopback-only server, host/origin checks, plain-text rendering of model outputs,
 
 ## Verification and AI assistance
 
-Codex adapted the interface and backend, retrieved and checked the source dataset, produced machine translations using Google's public web translation endpoint, and performed the checks recorded in `QA.md`. This endpoint is not the authenticated Cloud Translation API. Translation review and independent student verification remain necessary.
+Codex adapted the interface and backend, retrieved and checked the source dataset, produced machine translations using Google's public web translation endpoint, and performed the checks recorded in `QA.md`. This endpoint is not the authenticated Cloud Translation API. Translation review and independent verification remain necessary.
